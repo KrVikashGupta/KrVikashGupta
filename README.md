@@ -140,35 +140,26 @@ Hello, my name is Vikash Kumare Gupta.
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=KrVikashGupta.KrVikashGupta)
 
 
-<p align="center">
-  <!-- 1. GitHub Streak Stats -->
+
+<div align="center">
+
   <a href="https://github.com/KrVikashGupta">
     <img
       src="https://github-readme-streak-stats-eight.vercel.app/?user=KrVikashGupta&theme=tokyonight&background=0d1117&stroke=34a89d&ring=bf91f3&fire=70a5fd&currStreakNum=70a5fd&sideNums=70a5fd&dates=70a5fd"
       width="32%"
-      height="180"
-      alt="GitHub Streak Stats"
+      alt="GitHub Streak"
     />
-  </a>
-
-  <!-- 2. Digital GIF -->
-  <img
+  </a><img
     src="./digital.gif"
     width="17%"
-    height="180"
     alt="Digital Animation"
-  />
+  /><a href="https://github.com/KrVikashGupta"><img
+    src="https://github-stats-extended.vercel.app/api?username=KrVikashGupta&show_icons=true&include_all_commits=true&theme=react&hide_border=true&bg_color=0d1117&title_color=34a89d&icon_color=bf91f3&text_color=70a5fd"
+    width="32%"
+    alt="GitHub Stats"
+  /></a>
 
-  <!-- 3. GitHub Stats -->
-  <a href="https://github.com/KrVikashGupta">
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=KrVikashGupta&show_icons=true&include_all_commits=true&theme=react&hide_border=true&bg_color=0d1117&title_color=34a89d&icon_color=bf91f3&text_color=70a5fd"
-      width="32%"
-      height="180"
-      alt="GitHub Stats"
-    />
-  </a>
-</p>
+</div>
 
 <p align="center">
 
