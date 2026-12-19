@@ -156,8 +156,7 @@ Hello, my name is Vikash Kumare Gupta.
     width="35%"
     alt="GitHub Stats"
   /></a>
-
-  
+  <br>
 <p align="center">
   <a href="https://github.com/KrVikashGupta"> 
     <img
@@ -171,9 +170,6 @@ Hello, my name is Vikash Kumare Gupta.
 ---
 
 ## 🏆 GitHub Trophies
-<!-- <p align="center">
-  <img src="https://github-profile-trophy-ahmed.vercel.app/?username=KrVikashGupta&theme=onestar&no-bg=true&no-frame=true&row=1&column=7&v=3" alt="GitHub Trophies" />
-</p> -->
 
 <div align="center">
   <img width="300" src="./hello.gif">
