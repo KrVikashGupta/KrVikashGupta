@@ -158,33 +158,7 @@ Hello, my name is Vikash Kumare Gupta.
     width="32%"
     alt="GitHub Stats"
   /></a>
-
-</div>
-
-<p align="center">
-
-  <a href="https://github.com/KrVikashGupta">
-    <img
-      title="🔥 Get streak stats for your profile at git.io/streak-stats"
-      alt="KrVikashGupta's streak"
-      width="40%"
-      src="https://github-readme-streak-stats-eight.vercel.app/?user=KrVikashGupta&theme=tokyonight&background=0d1117&stroke=34a89d&ring=bf91f3&fire=70a5fd&currStreakNum=70a5fd&sideNums=70a5fd&dates=70a5fd"
-    />
-  </a>
-
-  <img src="./digital.gif" width="17%" />
-
-  <a href="https://github.com/KrVikashGupta">
-    <p align="center">
-  <a href="https://github.com/KrVikashGupta">
-    <img
-      width="40%"
-      src="https://github-stats-extended.vercel.app/api?username=KrVikashGupta&show_icons=true&include_all_commits=true&theme=react&hide_border=true&bg_color=0d1117&title_color=34a89d&icon_color=bf91f3&text_color=70a5fd"
-      alt="Vikash's GitHub Stats"
-    />
-  </a>
-</p>
-
+  
 <p align="center">
   <a href="https://github.com/KrVikashGupta"> 
     <img
