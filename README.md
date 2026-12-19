@@ -156,7 +156,7 @@ Hello, my name is Vikash Kumare Gupta.
     <p align="center">
   <a href="https://github.com/KrVikashGupta">
     <img
-      width="40%"
+      width="38%"
       src="https://github-stats-extended.vercel.app/api?username=KrVikashGupta&show_icons=true&include_all_commits=true&theme=react&hide_border=true&bg_color=0d1117&title_color=34a89d&icon_color=bf91f3&text_color=70a5fd"
       alt="Vikash's GitHub Stats"
     />
